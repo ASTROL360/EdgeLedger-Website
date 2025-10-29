@@ -1,0 +1,24 @@
+/* Align icon to left */
+#what .items .item {
+
+  display: flex;
+  text-align: left;
+
+}
+
+/* position icon */
+#what .items .item img {
+
+  margin-right: 1.3rem;
+  align-self: center;
+  margin-bottom: 0;
+
+}
+
+#contact .contact-img {
+
+  flex: 2;
+
+}
+
+
